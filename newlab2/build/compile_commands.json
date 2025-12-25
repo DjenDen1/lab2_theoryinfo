@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Danil/Desktop/theoryinfo/newlab2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\newlaboratory.dir\\main.cpp.obj -c C:\\Users\\Danil\\Desktop\\theoryinfo\\newlab2\\main.cpp",
+  "file": "C:/Users/Danil/Desktop/theoryinfo/newlab2/main.cpp",
+  "output": "C:/Users/Danil/Desktop/theoryinfo/newlab2/build/CMakeFiles/newlaboratory.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Danil/Desktop/theoryinfo/newlab2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\newlaboratory.dir\\node.cpp.obj -c C:\\Users\\Danil\\Desktop\\theoryinfo\\newlab2\\node.cpp",
+  "file": "C:/Users/Danil/Desktop/theoryinfo/newlab2/node.cpp",
+  "output": "C:/Users/Danil/Desktop/theoryinfo/newlab2/build/CMakeFiles/newlaboratory.dir/node.cpp.obj"
+}
+]

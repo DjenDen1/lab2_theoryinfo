@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/Danil/Desktop/theoryinfo/lab2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\laboratory1.dir\\main.cpp.obj -c C:\\Users\\Danil\\Desktop\\theoryinfo\\lab2\\main.cpp",
+  "file": "C:/Users/Danil/Desktop/theoryinfo/lab2/main.cpp",
+  "output": "C:/Users/Danil/Desktop/theoryinfo/lab2/build/CMakeFiles/laboratory1.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Danil/Desktop/theoryinfo/lab2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\laboratory1.dir\\node.cpp.obj -c C:\\Users\\Danil\\Desktop\\theoryinfo\\lab2\\node.cpp",
+  "file": "C:/Users/Danil/Desktop/theoryinfo/lab2/node.cpp",
+  "output": "C:/Users/Danil/Desktop/theoryinfo/lab2/build/CMakeFiles/laboratory1.dir/node.cpp.obj"
+},
+{
+  "directory": "C:/Users/Danil/Desktop/theoryinfo/lab2/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\laboratory1.dir\\mathnodes.cpp.obj -c C:\\Users\\Danil\\Desktop\\theoryinfo\\lab2\\mathnodes.cpp",
+  "file": "C:/Users/Danil/Desktop/theoryinfo/lab2/mathnodes.cpp",
+  "output": "C:/Users/Danil/Desktop/theoryinfo/lab2/build/CMakeFiles/laboratory1.dir/mathnodes.cpp.obj"
+}
+]

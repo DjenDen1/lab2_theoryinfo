@@ -1,0 +1,24 @@
+# ninja log v7
+3	251	7827711078113915	CMakeFiles/newlaboratory.dir/main.cpp.obj	5b7f06dcd4260ec
+383	481	7827746972490914	newlaboratory.exe	86a404c97f96b9b7
+6	383	7827746968687418	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+5	679	7827774222491022	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+679	1093	7827774229284127	newlaboratory.exe	86a404c97f96b9b7
+7	563	7827785797195586	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+564	679	7827785802750579	newlaboratory.exe	86a404c97f96b9b7
+44	626	7827792415442995	CMakeFiles/newlaboratory.dir/main.cpp.obj	5b7f06dcd4260ec
+40	593	7827792563267541	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+594	693	7827792568848447	newlaboratory.exe	86a404c97f96b9b7
+30	895	7827794809100190	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+896	1034	7827794817834934	newlaboratory.exe	86a404c97f96b9b7
+12	619	7827797182917654	CMakeFiles/newlaboratory.dir/main.cpp.obj	5b7f06dcd4260ec
+19	798	7827797182982292	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+798	915	7827797190751390	newlaboratory.exe	86a404c97f96b9b7
+43	626	7827798502931030	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+626	721	7827798508863919	newlaboratory.exe	86a404c97f96b9b7
+24	738	7827799557218709	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+738	905	7827799564301147	newlaboratory.exe	86a404c97f96b9b7
+9	676	7827802187722510	CMakeFiles/newlaboratory.dir/main.cpp.obj	5b7f06dcd4260ec
+64	761	7827803642435886	CMakeFiles/newlaboratory.dir/node.cpp.obj	5e662a5fc5bcd264
+66	927	7827804639626807	CMakeFiles/newlaboratory.dir/main.cpp.obj	5b7f06dcd4260ec
+928	1113	7827804648141812	newlaboratory.exe	86a404c97f96b9b7
